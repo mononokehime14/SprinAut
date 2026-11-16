@@ -1,4 +1,4 @@
-# 春秋 / SprinAut — P0 小型 Demo 规格
+# 春秋 / SpringAutumn — P0 小型 Demo 规格
 
 > 版本：v0.1
 > 日期：2026-08-11

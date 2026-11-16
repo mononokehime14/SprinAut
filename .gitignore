@@ -1,0 +1,18 @@
+# 个人配置，含 DeepSeek API 密钥 —— 绝不提交
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# P0 demo 本地数据（duckdb 文件等）
+p0/data/
+
+# SpringAutumn 插件运行时账本（原型期，随机器变化）
+plugin/data/
+
+# 编辑器 / 系统
+.vscode/
+.DS_Store

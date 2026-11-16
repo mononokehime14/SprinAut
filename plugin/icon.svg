@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="SpringAutumn 春秋">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0f2a3d"/>
+  <path d="M20 46c0-9 6-11 12-13s12-4 12-13" fill="none" stroke="#4cc2c8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="20" cy="46" r="4.2" fill="#4cc2c8"/>
+  <circle cx="44" cy="20" r="4.2" fill="#f2b544"/>
+  <circle cx="32" cy="37" r="3.4" fill="#e8f1f3"/>
+  <path d="M38.5 42.5l4 4m0-4l-4 4" stroke="#e8f1f3" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

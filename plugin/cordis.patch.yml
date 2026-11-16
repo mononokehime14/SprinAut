@@ -1,0 +1,4 @@
+- insert:
+    - id: springautumn
+      name: '@springautumn/dsh-springautumn'
+      config: {}

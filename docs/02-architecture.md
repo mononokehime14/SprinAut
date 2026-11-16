@@ -1,4 +1,4 @@
-# 春秋 / SprinAut — 顶层设计 v0.2
+# 春秋 / SpringAutumn — 顶层设计 v0.2
 
 > 版本：v0.2（核心设计已锁定；P0 demo 规格见 [04-p0-demo.md](04-p0-demo.md)）
 > 日期：2026-08-11
